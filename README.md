@@ -1,42 +1,42 @@
 # 🚢 GoldFile 
 
-> *"Library UI? Siapa butuh Library UI?! Kita rakit engine sendiri, Trainer-san!"* — GoldShip
+> *"UI Library? Who needs a UI Library?! We're building our own engine from scratch, Trainer-san!"* — GoldShip
 
-![Gold Ship bingung](https://cdn.cdnstep.com/S2avKgB9SUVfsUQxBqN2/cover.thumb256.webp)
+![Confused Gold Ship](https://cdn.cdnstep.com/S2avKgB9SUVfsUQxBqN2/cover.thumb256.webp)
 ---
 
-## 🧐 Apa ini?!
+## 🧐 What is this?!
 
-**GoldFile** adalah File Manager berbasis TUI (Text User Interface) yang super ringan.
+**GoldFile** is a super lightweight TUI (Text User Interface) File Manager.
 
-Apa yang bikin spesial? **KITA GAK PAKE LIBRARY UI APAPUN!**
-Biasanya orang bikin TUI pake `bubbletea` atau `tview` yang beratnya minta ampun. GoldFile? **Nggak.** Kita nulis *Render Engine* sendiri pake **ANSI Escape Codes** murni. Hasilnya? Aplikasi yang ngebut kayak Gold Ship pas lagi *mood* lari! 🚀💨
+What makes it special? **WE DON'T USE ANY UI LIBRARIES AT ALL!**
+Usually, people build TUIs using `bubbletea` or `tview`, which are heavy as heck. GoldFile? **Nope.** We wrote our own *Render Engine* using pure **ANSI Escape Codes**. The result? An app that flies as fast as Gold Ship when she's actually in the mood to run! 🚀💨
 
-## ✨ Fitur Unggulan (The Gold Specs)
+## ✨ Key Features (The Gold Specs)
 
-* **🧠 Smart Recursive Search:**
-    Bukan cuma cari nama file, tapi bisa cari sampai ke **Isi File-nya** (Content Grep) dan masuk ke sub-folder dalam-dalam!
-* **🔍 Multi-Filter Logic:**
-    Pake logika koma (`,`) buat filter berlapis.
-    Contoh: `main, .go, import` 👉 Cari file `main.go` yang di dalamnya ada kata `import`. *Cerdas kan?* 🧐
-* **⚡ Zero Bloat UI:**
-    Tampilan antarmuka dibuat manual pixel-per-pixel (eh, char-per-char) di terminal. Tanpa dependensi aneh-aneh.
-* **🛡️ Anti-Lag Protocol:**
-    Pencarian otomatis menghindari "Folder Terkutuk" kayak `node_modules`, `.git`, atau `vendor`. Laptopmu gak bakal *hang*!
-* **🖼 Image Preview (Waifu Support):**
-    Preview gambar langsung di terminal via `chafa`.
-* **🏎 Vim-Style Navigation:**
-    Navigasi sat-set pake `j` dan `k`.
+- **🧠 Smart Recursive Search:**
+    Not just searching by filename—it digs deep into **File Contents** (Content Grep) and traverses nested subfolders!
+- **🔍 Multi-Filter Logic:**
+    Use comma (`,`) logic for layered filtering.
+    Example: `main, .go, import` 👉 Finds `main.go` files containing the word `import`. *Pretty smart, right?* 🧐
+- **⚡ Zero Bloat UI:**
+    The interface is crafted manually pixel-by-pixel (well, char-by-char) in the terminal. Zero weird dependencies.
+- **🛡️ Anti-Lag Protocol:**
+    Searches automatically skip "Cursed Folders" like `node_modules`, `.git`, or `vendor`. Your laptop won't freeze!
+- **🖼 Image Preview (Waifu Support):**
+    Preview images directly inside your terminal via `chafa`.
+- **🏎 Vim-Style Navigation:**
+    Zip around effortlessly using `j` and `k`.
 
 ---
 
-## 🚀 Cara Install
+## 🚀 Installation
 
-Pastikan kamu sudah install **Go** (Golang).
+Make sure you already have **Go** (Golang) installed.
 
-1.  **Clone & Masuk Folder:**
+1.  **Clone & Enter Directory:**
     ```bash
-    git clone [https://github.com/username-kamu/goldfile.git](https://github.com/username-kamu/goldfile.git)
+    git clone [https://github.com/your-username/goldfile.git](https://github.com/your-username/goldfile.git)
     cd goldfile
     ```
 
@@ -45,42 +45,42 @@ Pastikan kamu sudah install **Go** (Golang).
     go build -o goldfile
     ```
 
-3.  **Jalankan:**
+3.  **Run:**
     ```bash
     ./goldfile
     ```
 
-> **Catatan:** Install `chafa` dulu kalau mau liat gambar (`sudo apt install chafa`).
+> **Note:** Install `chafa` first if you want image previews (`sudo apt install chafa`).
 
 ---
 
-## 🎮 Kontrol (Cheatsheet)
+## 🎮 Controls (Cheatsheet)
 
-| Tombol | Fungsi | Komentar Gold Ship |
+| Key | Function | Gold Ship's Commentary |
 | :--- | :--- | :--- |
-| `j` / `↓` | Turun | Gas pol ke bawah! |
-| `k` / `↑` | Naik | Rem dikit, naik lagi! |
+| `j` / `↓` | Down | Full throttle downward! |
+| `k` / `↑` | Up | Hit the brakes, heading back up! |
 | `/` | **SEARCH MODE** | *Serious Mode On* 🧐 |
-| `Enter` | Buka Folder/File | Masuk, Pak Eko! |
-| `Backspace` | Kembali (Parent Dir) | Mundur alon-alon. |
-| `Tab` | Preview File | Intip isinya dikit. |
-| `q` | Keluar | Bye bye, Trainer-san! 👋 |
+| `Enter` | Open Folder/File | Coming right in! |
+| `Backspace` | Back (Parent Dir) | Backing up nice and slow. |
+| `Tab` | Preview File | Take a quick peek inside. |
+| `q` | Quit | Bye-bye, Trainer-san! 👋 |
 
 ---
 
-## 🔍 Cara Pakai Search
-Saat kamu tekan `/`, bar kuning akan muncul di bawah.
+## 🔍 How to Use Search
+When you press `/`, a yellow bar will appear at the bottom.
 
-1.  **Cari Nama:** Ketik `json` -> Muncul semua file `.json`.
-2.  **Cari Isi File:** Lupa nama file tapi ingat isinya? Ketik aja variabelnya, misal `StateAplikasi`. Ketemu deh!
-3.  **Combo Maut:** Ketik `utils, .go` -> Cari semua file `.go` di dalam folder/subfolder `utils`.
+1.  **Search by Name:** Type `json` -> Displays all `.json` files.
+2.  **Search File Contents:** Forgot the filename but remember what's inside? Just type a variable name, like `AppState`. Found it!
+3.  **Deadly Combo:** Type `utils, .go` -> Finds all `.go` files inside the `utils` folder/subfolders.
 
 ---
 
-## 📜 Lisensi
+## 📜 License
 
-Project ini dilindungi oleh **MIT License**.
-Artinya: Bebas kamu pake, kamu modif, kamu jual, atau kamu jadiin bungkus gorengan. Yang penting jangan lupa kredit ke pembuat aslinya (dan GoldShip).
+This project is protected under the **MIT License**.
+That means: You're free to use it, modify it, sell it, or use it to wrap street snacks. Just don't forget to credit the original creator (and GoldShip).
 
 ```text
 MIT License
