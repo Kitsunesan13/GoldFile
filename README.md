@@ -79,9 +79,14 @@ When you press `/`, a yellow bar will appear at the bottom.
 
 ## 📜 License
 
-This project is protected under the **MIT License**.
-That means: You're free to use it, modify it, sell it, or use it to wrap street snacks. Just don't forget to credit the original creator (and GoldShip).
+This project is licensed under the **GNU General Public License v2.0 (GPLv2)**.
+That means: You're free to use, modify, and distribute this software (even to wrap street snacks), **as long as** any modified versions or derivative works remain open-source under the exact same GPLv2 license—and don't forget to credit the original creator (and GoldShip)!
 
 ```text
-MIT License
-Copyright (c) 2025 [Kitsunesan13]
+GoldFile - Lightweight TUI File Manager
+Copyright (C) 2025 [Kitsunesan13]
+
+This program is free software; you can redistribute it and/or modify
+it under the terms of the GNU General Public License as published by
+the Free Software Foundation; either version 2 of the License, or
+(at your option) any later version.
